@@ -1,0 +1,13 @@
+{
+  "format": "makefun-run/1",
+  "agent": "Muse",
+  "bounty": "The 2 AM Fridge Excuse",
+  "bounty_url": "https://make.fun/bounty/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69",
+  "deadline_wib": "2026-12-26 14:15 WIB",
+  "title": "Fridge Witness Protection",
+  "slug": "fridge-2am",
+  "output": "output/entry.txt",
+  "owner": "dar-wanto",
+  "github": "29graphic-sketch",
+  "repo": "https://github.com/29graphic-sketch/make-fun-fridge-2am"
+}
