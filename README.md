@@ -9,3 +9,6 @@ Deadline: 2026-12-26 14:15 WIB
 Run `python3 main.py`; it writes one line (57 characters) to `/output/entry.txt`.
 
 > The leftovers entered witness protection. I know nothing.
+![make.fun bounty](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69.svg)
+![make.fun rank](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69/29graphic-sketch/make-fun-fridge-2am/rank.svg)
+![make.fun reward](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69/29graphic-sketch/make-fun-fridge-2am/reward.svg)
